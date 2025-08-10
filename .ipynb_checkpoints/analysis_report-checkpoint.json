@@ -1,0 +1,5393 @@
+{
+  "video_path": "temp_video.mp4",
+  "analysis_period": {
+    "start": 0,
+    "duration": 10
+  },
+  "total_frames_analyzed": 136,
+  "overall_analysis": {
+    "frames_with_pose": 136,
+    "pose_detection_rate": 1.0,
+    "average_metrics": {
+      "front_elbow_angle": 114.68490263158607,
+      "stance_width": 0.03766450329738505,
+      "spine_lean": 31.552223121563255,
+      "hip_ankle_ratio": 1.1409024884905836,
+      "back_elbow_angle": 113.97495344969413,
+      "weight_transfer": 0.014978886088904212,
+      "front_knee_angle": 145.68877719502035,
+      "head_knee_alignment": 0.07181736870723612
+    },
+    "average_scores": {
+      "balance": 4.397058823529412,
+      "footwork": 7.088235294117647,
+      "head_position": 8.264705882352942,
+      "follow_through": 5.375,
+      "bat_swing": 5.794117647058823
+    },
+    "overall_technique_score": 6.2,
+    "grade": "B (Good)"
+  },
+  "key_frames": 18,
+  "detailed_frames": [
+    {
+      "frame_number": 0,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 124.12938877839301,
+        "back_elbow_angle": 137.18927520605163,
+        "spine_lean": 26.218026613845915,
+        "front_knee_angle": 141.3716477689451,
+        "head_knee_alignment": 0.05123847723007202,
+        "stance_width": 0.05432116985321045,
+        "hip_ankle_ratio": 0.34025048334463515,
+        "weight_transfer": -0.05432116985321045
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 1,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 140.0628419365814,
+        "back_elbow_angle": 113.52427162781034,
+        "spine_lean": 28.373779252527857,
+        "front_knee_angle": 144.35755836737522,
+        "head_knee_alignment": 0.01759636402130127,
+        "stance_width": 0.04477125406265259,
+        "hip_ankle_ratio": 0.11891306113265622,
+        "weight_transfer": -0.04477125406265259
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 2,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 143.0860208964484,
+        "back_elbow_angle": 131.38748453582596,
+        "spine_lean": 31.383196666965215,
+        "front_knee_angle": 146.86103781384801,
+        "head_knee_alignment": 0.031426072120666504,
+        "stance_width": 0.018678784370422363,
+        "hip_ankle_ratio": 0.5108941916790585,
+        "weight_transfer": -0.018678784370422363
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 3,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 153.41775208025172,
+        "back_elbow_angle": 127.60009048200267,
+        "spine_lean": 30.151052918994203,
+        "front_knee_angle": 138.51126283282667,
+        "head_knee_alignment": 0.037941038608551025,
+        "stance_width": 0.019520461559295654,
+        "hip_ankle_ratio": 0.7341915547833734,
+        "weight_transfer": 0.019520461559295654
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 4,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 149.39762299639406,
+        "back_elbow_angle": 131.84830871547263,
+        "spine_lean": 31.591677235668723,
+        "front_knee_angle": 141.18375951801994,
+        "head_knee_alignment": 0.04119980335235596,
+        "stance_width": 0.02171725034713745,
+        "hip_ankle_ratio": 0.9030725528673959,
+        "weight_transfer": 0.02171725034713745
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 5,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 142.32307786754885,
+        "back_elbow_angle": 129.49361482825066,
+        "spine_lean": 33.23684370015032,
+        "front_knee_angle": 134.97044864466093,
+        "head_knee_alignment": 0.042913615703582764,
+        "stance_width": 0.035664498805999756,
+        "hip_ankle_ratio": 0.6328643221119377,
+        "weight_transfer": 0.035664498805999756
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 6,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 148.06560277433732,
+        "back_elbow_angle": 130.21862194255428,
+        "spine_lean": 33.478345345295295,
+        "front_knee_angle": 140.3990997073569,
+        "head_knee_alignment": 0.0416182279586792,
+        "stance_width": 0.017973244190216064,
+        "hip_ankle_ratio": 1.17810181700001,
+        "weight_transfer": 0.017973244190216064
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 7,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 154.4457209276208,
+        "back_elbow_angle": 138.79815067526906,
+        "spine_lean": 34.00392832493973,
+        "front_knee_angle": 141.19718076634425,
+        "head_knee_alignment": 0.03912913799285889,
+        "stance_width": 0.010705769062042236,
+        "hip_ankle_ratio": 1.8041567147144137,
+        "weight_transfer": 0.010705769062042236
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 8,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 58.48593662172693,
+        "back_elbow_angle": 137.05322977079922,
+        "spine_lean": 34.486360974350674,
+        "front_knee_angle": 140.53446276161733,
+        "head_knee_alignment": 0.03723639249801636,
+        "stance_width": 0.0067372918128967285,
+        "hip_ankle_ratio": 1.0,
+        "weight_transfer": 0.0067372918128967285
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 9,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 99.75163765622504,
+        "back_elbow_angle": 134.31828931167573,
+        "spine_lean": 34.44165620758423,
+        "front_knee_angle": 140.34689627138053,
+        "head_knee_alignment": 0.03793257474899292,
+        "stance_width": 0.0072272419929504395,
+        "hip_ankle_ratio": 1.0,
+        "weight_transfer": 0.0072272419929504395
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 10,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 77.07402986276229,
+        "back_elbow_angle": 139.91066617560728,
+        "spine_lean": 34.32647463304945,
+        "front_knee_angle": 132.0313600882855,
+        "head_knee_alignment": 0.03140521049499512,
+        "stance_width": 0.0013560652732849121,
+        "hip_ankle_ratio": 1.0,
+        "weight_transfer": 0.0013560652732849121
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 11,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 74.90574724021563,
+        "back_elbow_angle": 140.6229616068706,
+        "spine_lean": 34.36082324362751,
+        "front_knee_angle": 130.64012812298168,
+        "head_knee_alignment": 0.027964115142822266,
+        "stance_width": 0.008539676666259766,
+        "hip_ankle_ratio": 1.0,
+        "weight_transfer": -0.008539676666259766
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 12,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 141.7527537997266,
+        "back_elbow_angle": 147.7353069365203,
+        "spine_lean": 34.568771107692854,
+        "front_knee_angle": 142.9100390163511,
+        "head_knee_alignment": 0.04465705156326294,
+        "stance_width": 0.01599985361099243,
+        "hip_ankle_ratio": 1.122674931919697,
+        "weight_transfer": 0.01599985361099243
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 13,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 137.83516916711687,
+        "back_elbow_angle": 145.9595843250529,
+        "spine_lean": 33.80378013892204,
+        "front_knee_angle": 143.56112534349373,
+        "head_knee_alignment": 0.04856693744659424,
+        "stance_width": 0.030862927436828613,
+        "hip_ankle_ratio": 0.5967894568110098,
+        "weight_transfer": 0.030862927436828613
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 14,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 172.0891739903422,
+        "back_elbow_angle": 146.3835193396021,
+        "spine_lean": 33.572496939510025,
+        "front_knee_angle": 140.6330042209901,
+        "head_knee_alignment": 0.047118425369262695,
+        "stance_width": 0.0353626012802124,
+        "hip_ankle_ratio": 0.5119369073263148,
+        "weight_transfer": 0.0353626012802124
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 15,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 174.55509030421183,
+        "back_elbow_angle": 139.683828768659,
+        "spine_lean": 33.65831538291391,
+        "front_knee_angle": 140.37720232343045,
+        "head_knee_alignment": 0.04653257131576538,
+        "stance_width": 0.03138095140457153,
+        "hip_ankle_ratio": 0.5216501894640873,
+        "weight_transfer": 0.03138095140457153
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 16,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 173.48037449018315,
+        "back_elbow_angle": 140.5868299111777,
+        "spine_lean": 33.56768294130782,
+        "front_knee_angle": 143.46439558902247,
+        "head_knee_alignment": 0.04986119270324707,
+        "stance_width": 0.031835079193115234,
+        "hip_ankle_ratio": 0.5251767446040472,
+        "weight_transfer": 0.031835079193115234
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 17,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 175.91116825936086,
+        "back_elbow_angle": 141.40106086586695,
+        "spine_lean": 33.331194515518476,
+        "front_knee_angle": 144.78910147251167,
+        "head_knee_alignment": 0.051205456256866455,
+        "stance_width": 0.030704200267791748,
+        "hip_ankle_ratio": 0.551151066427763,
+        "weight_transfer": 0.030704200267791748
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 18,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 177.76588943846644,
+        "back_elbow_angle": 142.49313890452171,
+        "spine_lean": 33.51362645388527,
+        "front_knee_angle": 146.55414063131226,
+        "head_knee_alignment": 0.05391550064086914,
+        "stance_width": 0.03614550828933716,
+        "hip_ankle_ratio": 0.4982775992256205,
+        "weight_transfer": 0.03614550828933716
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 19,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 175.31243393890705,
+        "back_elbow_angle": 141.47743494076005,
+        "spine_lean": 33.78805687039247,
+        "front_knee_angle": 146.19635919795414,
+        "head_knee_alignment": 0.054168641567230225,
+        "stance_width": 0.03439688682556152,
+        "hip_ankle_ratio": 0.5930315170755037,
+        "weight_transfer": 0.03439688682556152
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 20,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 162.41832956893077,
+        "back_elbow_angle": 150.1133190854692,
+        "spine_lean": 34.45548004085159,
+        "front_knee_angle": 145.37001584187567,
+        "head_knee_alignment": 0.05366194248199463,
+        "stance_width": 0.03433787822723389,
+        "hip_ankle_ratio": 0.7837800775567876,
+        "weight_transfer": 0.03433787822723389
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 21,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 154.8064494484076,
+        "back_elbow_angle": 123.70110655284901,
+        "spine_lean": 34.4652034749849,
+        "front_knee_angle": 142.90201359603682,
+        "head_knee_alignment": 0.05295759439468384,
+        "stance_width": 0.03515893220901489,
+        "hip_ankle_ratio": 0.5856164673851313,
+        "weight_transfer": 0.03515893220901489
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 22,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 154.29552636360873,
+        "back_elbow_angle": 118.0614561750609,
+        "spine_lean": 35.374615511399945,
+        "front_knee_angle": 146.0439737595706,
+        "head_knee_alignment": 0.0550190806388855,
+        "stance_width": 0.029213011264801025,
+        "hip_ankle_ratio": 0.5408691465029494,
+        "weight_transfer": 0.029213011264801025
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 23,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 151.03857833233545,
+        "back_elbow_angle": 117.00737914106476,
+        "spine_lean": 36.03015352023866,
+        "front_knee_angle": 142.39533299550783,
+        "head_knee_alignment": 0.05220615863800049,
+        "stance_width": 0.030830979347229004,
+        "hip_ankle_ratio": 0.560735648361166,
+        "weight_transfer": 0.030830979347229004
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 24,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 140.42293809895148,
+        "back_elbow_angle": 119.58226418970155,
+        "spine_lean": 37.34367604577531,
+        "front_knee_angle": 138.35586963071316,
+        "head_knee_alignment": 0.05466437339782715,
+        "stance_width": 0.03758019208908081,
+        "hip_ankle_ratio": 0.6187162068927233,
+        "weight_transfer": 0.03758019208908081
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 25,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 140.25143747362307,
+        "back_elbow_angle": 127.79530393855084,
+        "spine_lean": 37.3727861552547,
+        "front_knee_angle": 138.60135204489632,
+        "head_knee_alignment": 0.05477625131607056,
+        "stance_width": 0.040361225605010986,
+        "hip_ankle_ratio": 0.5954317292058321,
+        "weight_transfer": 0.040361225605010986
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 26,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 141.9453616445638,
+        "back_elbow_angle": 132.53016910980068,
+        "spine_lean": 37.621570494140755,
+        "front_knee_angle": 137.2798097646238,
+        "head_knee_alignment": 0.055671870708465576,
+        "stance_width": 0.0475773811340332,
+        "hip_ankle_ratio": 0.5355805947262395,
+        "weight_transfer": 0.0475773811340332
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 27,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 144.57802737966801,
+        "back_elbow_angle": 134.90394405347854,
+        "spine_lean": 38.13825732479771,
+        "front_knee_angle": 135.92080372272972,
+        "head_knee_alignment": 0.056309640407562256,
+        "stance_width": 0.05081462860107422,
+        "hip_ankle_ratio": 0.5636776739297712,
+        "weight_transfer": 0.05081462860107422
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 28,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 145.68736363627647,
+        "back_elbow_angle": 137.02238105639347,
+        "spine_lean": 39.06293123530063,
+        "front_knee_angle": 133.4610684207182,
+        "head_knee_alignment": 0.05654996633529663,
+        "stance_width": 0.05319005250930786,
+        "hip_ankle_ratio": 0.5819913243334406,
+        "weight_transfer": 0.05319005250930786
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 29,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 147.71902323043642,
+        "back_elbow_angle": 137.5798577673345,
+        "spine_lean": 39.763410343006456,
+        "front_knee_angle": 133.21832457789225,
+        "head_knee_alignment": 0.05749070644378662,
+        "stance_width": 0.05228304862976074,
+        "hip_ankle_ratio": 0.5784984335882457,
+        "weight_transfer": 0.05228304862976074
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 30,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 144.85650381156628,
+        "back_elbow_angle": 143.78849144810823,
+        "spine_lean": 40.21904105051645,
+        "front_knee_angle": 129.83407278732884,
+        "head_knee_alignment": 0.05872851610183716,
+        "stance_width": 0.05510479211807251,
+        "hip_ankle_ratio": 0.6085375417115105,
+        "weight_transfer": 0.05510479211807251
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 31,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 131.94877037552746,
+        "back_elbow_angle": 142.95878612157662,
+        "spine_lean": 40.57390958115549,
+        "front_knee_angle": 133.90004751894344,
+        "head_knee_alignment": 0.06394428014755249,
+        "stance_width": 0.056503474712371826,
+        "hip_ankle_ratio": 0.6090175754321598,
+        "weight_transfer": 0.056503474712371826
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 8,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 32,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 117.61377674219302,
+        "back_elbow_angle": 144.04146227019993,
+        "spine_lean": 40.790304080279434,
+        "front_knee_angle": 139.0116431433262,
+        "head_knee_alignment": 0.06997406482696533,
+        "stance_width": 0.059139788150787354,
+        "hip_ankle_ratio": 0.6084513117805768,
+        "weight_transfer": 0.059139788150787354
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 33,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 122.73683450476561,
+        "back_elbow_angle": 141.48098801437567,
+        "spine_lean": 40.66301641910067,
+        "front_knee_angle": 137.43627142070525,
+        "head_knee_alignment": 0.06871229410171509,
+        "stance_width": 0.05877041816711426,
+        "hip_ankle_ratio": 0.606279487709989,
+        "weight_transfer": 0.05877041816711426
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 34,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 118.88828377048013,
+        "back_elbow_angle": 141.95803328654446,
+        "spine_lean": 41.35373003137594,
+        "front_knee_angle": 137.29844792603467,
+        "head_knee_alignment": 0.0689207911491394,
+        "stance_width": 0.05784189701080322,
+        "hip_ankle_ratio": 0.6203749693433606,
+        "weight_transfer": 0.05784189701080322
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 35,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 116.61265074915576,
+        "back_elbow_angle": 147.08587122295265,
+        "spine_lean": 41.025236553236,
+        "front_knee_angle": 142.22091931716196,
+        "head_knee_alignment": 0.07229572534561157,
+        "stance_width": 0.05823647975921631,
+        "hip_ankle_ratio": 0.6083787252596091,
+        "weight_transfer": 0.05823647975921631
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 6,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 36,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 112.33214400921483,
+        "back_elbow_angle": 150.0934862645192,
+        "spine_lean": 41.02892016276486,
+        "front_knee_angle": 136.55683838258847,
+        "head_knee_alignment": 0.06997579336166382,
+        "stance_width": 0.060453176498413086,
+        "hip_ankle_ratio": 0.5806360649789596,
+        "weight_transfer": 0.060453176498413086
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 37,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 102.75054564485048,
+        "back_elbow_angle": 149.2285765551362,
+        "spine_lean": 41.01798349860247,
+        "front_knee_angle": 132.7495184084205,
+        "head_knee_alignment": 0.06780827045440674,
+        "stance_width": 0.0638120174407959,
+        "hip_ankle_ratio": 0.5465491860547662,
+        "weight_transfer": 0.0638120174407959
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 38,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 94.37861937616385,
+        "back_elbow_angle": 149.10186548815943,
+        "spine_lean": 41.23568970466049,
+        "front_knee_angle": 127.60310229775601,
+        "head_knee_alignment": 0.06341338157653809,
+        "stance_width": 0.06327259540557861,
+        "hip_ankle_ratio": 0.545950309833468,
+        "weight_transfer": 0.06327259540557861
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 39,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 90.49357537257472,
+        "back_elbow_angle": 145.46373264083678,
+        "spine_lean": 40.96917836805446,
+        "front_knee_angle": 121.72528686989824,
+        "head_knee_alignment": 0.059852421283721924,
+        "stance_width": 0.06577563285827637,
+        "hip_ankle_ratio": 0.6026141516512434,
+        "weight_transfer": 0.06577563285827637
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 40,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 88.93857025064433,
+        "back_elbow_angle": 149.1799752262654,
+        "spine_lean": 40.45815195298751,
+        "front_knee_angle": 119.24997457028856,
+        "head_knee_alignment": 0.057512104511260986,
+        "stance_width": 0.0664626955986023,
+        "hip_ankle_ratio": 0.6611425942483761,
+        "weight_transfer": 0.0664626955986023
+      },
+      "scores": {
+        "footwork": 4,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Poor foot positioning"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 41,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 88.6499179969876,
+        "back_elbow_angle": 147.9738742178122,
+        "spine_lean": 40.847673037509836,
+        "front_knee_angle": 124.72244743671305,
+        "head_knee_alignment": 0.061423659324645996,
+        "stance_width": 0.065970778465271,
+        "hip_ankle_ratio": 0.688523553359848,
+        "weight_transfer": 0.065970778465271
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 42,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 78.7668532548473,
+        "back_elbow_angle": 149.8144666260921,
+        "spine_lean": 40.2370118004476,
+        "front_knee_angle": 124.9674804478285,
+        "head_knee_alignment": 0.061634838581085205,
+        "stance_width": 0.06321686506271362,
+        "hip_ankle_ratio": 0.7220043692126084,
+        "weight_transfer": 0.06321686506271362
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 43,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 75.01703846681895,
+        "back_elbow_angle": 146.94079287370076,
+        "spine_lean": 39.23334645050013,
+        "front_knee_angle": 134.09163436705984,
+        "head_knee_alignment": 0.062196552753448486,
+        "stance_width": 0.05523103475570679,
+        "hip_ankle_ratio": 0.7543769148833992,
+        "weight_transfer": 0.05523103475570679
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 44,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 74.27157535993568,
+        "back_elbow_angle": 147.73742056815365,
+        "spine_lean": 39.0964756398634,
+        "front_knee_angle": 138.13665533859415,
+        "head_knee_alignment": 0.059020817279815674,
+        "stance_width": 0.04464370012283325,
+        "hip_ankle_ratio": 0.9033360614261472,
+        "weight_transfer": 0.04464370012283325
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 45,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 70.10563186976475,
+        "back_elbow_angle": 148.69537458385696,
+        "spine_lean": 36.93176696116268,
+        "front_knee_angle": 138.9661772095245,
+        "head_knee_alignment": 0.0523686408996582,
+        "stance_width": 0.03313189744949341,
+        "hip_ankle_ratio": 0.9574030198197031,
+        "weight_transfer": 0.03313189744949341
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 46,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 69.16407439766672,
+        "back_elbow_angle": 144.0040162224242,
+        "spine_lean": 38.53544628123423,
+        "front_knee_angle": 139.15277374719687,
+        "head_knee_alignment": 0.054389238357543945,
+        "stance_width": 0.03177487850189209,
+        "hip_ankle_ratio": 1.0215571737817346,
+        "weight_transfer": 0.03177487850189209
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 47,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 60.93437448646337,
+        "back_elbow_angle": 157.59418678472053,
+        "spine_lean": 38.95489754388193,
+        "front_knee_angle": 135.59895989572956,
+        "head_knee_alignment": 0.054503440856933594,
+        "stance_width": 0.032134830951690674,
+        "hip_ankle_ratio": 0.9659119363867543,
+        "weight_transfer": 0.032134830951690674
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 48,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 64.94731436270811,
+        "back_elbow_angle": 168.34833925055844,
+        "spine_lean": 37.27443259551841,
+        "front_knee_angle": 134.06958341260358,
+        "head_knee_alignment": 0.05585378408432007,
+        "stance_width": 0.0335046648979187,
+        "hip_ankle_ratio": 1.1085845423089582,
+        "weight_transfer": 0.0335046648979187
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 49,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 66.40609405605835,
+        "back_elbow_angle": 170.1701040934687,
+        "spine_lean": 34.66436263203947,
+        "front_knee_angle": 130.83706906601407,
+        "head_knee_alignment": 0.054114699363708496,
+        "stance_width": 0.029098093509674072,
+        "hip_ankle_ratio": 0.9696467527679056,
+        "weight_transfer": 0.029098093509674072
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 50,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 64.7017889513,
+        "back_elbow_angle": 108.61337735907834,
+        "spine_lean": 35.061522269352345,
+        "front_knee_angle": 129.07674872857288,
+        "head_knee_alignment": 0.05440795421600342,
+        "stance_width": 0.028381764888763428,
+        "hip_ankle_ratio": 0.9006315011330058,
+        "weight_transfer": 0.028381764888763428
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 51,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 63.837516175596626,
+        "back_elbow_angle": 158.49575248687427,
+        "spine_lean": 32.80743481047811,
+        "front_knee_angle": 131.04152008022075,
+        "head_knee_alignment": 0.05666607618331909,
+        "stance_width": 0.02880781888961792,
+        "hip_ankle_ratio": 1.1505808841025005,
+        "weight_transfer": 0.02880781888961792
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 52,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 51.614510626115326,
+        "back_elbow_angle": 157.88024930722133,
+        "spine_lean": 29.04800298498786,
+        "front_knee_angle": 133.4245020421011,
+        "head_knee_alignment": 0.055303215980529785,
+        "stance_width": 0.027102231979370117,
+        "hip_ankle_ratio": 1.3326127116780295,
+        "weight_transfer": 0.027102231979370117
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 53,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 52.77746187405179,
+        "back_elbow_angle": 176.4581156244084,
+        "spine_lean": 27.29029897109997,
+        "front_knee_angle": 136.64826329323975,
+        "head_knee_alignment": 0.0562666654586792,
+        "stance_width": 0.026179373264312744,
+        "hip_ankle_ratio": 1.4356024470819664,
+        "weight_transfer": 0.026179373264312744
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 54,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 57.4383265150616,
+        "back_elbow_angle": 178.03362954366625,
+        "spine_lean": 28.12385767364379,
+        "front_knee_angle": 132.1757181687938,
+        "head_knee_alignment": 0.05998760461807251,
+        "stance_width": 0.029366493225097656,
+        "hip_ankle_ratio": 1.4117839281654923,
+        "weight_transfer": 0.029366493225097656
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 55,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 60.097089556125844,
+        "back_elbow_angle": 172.23395787199252,
+        "spine_lean": 26.129669529536915,
+        "front_knee_angle": 126.11162176405026,
+        "head_knee_alignment": 0.05964940786361694,
+        "stance_width": 0.02298527956008911,
+        "hip_ankle_ratio": 1.6809161136740234,
+        "weight_transfer": 0.02298527956008911
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 56,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 59.79945489437048,
+        "back_elbow_angle": 123.31170529946098,
+        "spine_lean": 25.93379911758816,
+        "front_knee_angle": 107.96502783900117,
+        "head_knee_alignment": 0.04415923357009888,
+        "stance_width": 0.013792932033538818,
+        "hip_ankle_ratio": 1.936566309575769,
+        "weight_transfer": 0.013792932033538818
+      },
+      "scores": {
+        "footwork": 4,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Poor foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 57,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 59.2638778684224,
+        "back_elbow_angle": 161.87783274792633,
+        "spine_lean": 25.39376170354304,
+        "front_knee_angle": 115.63824189280422,
+        "head_knee_alignment": 0.05103886127471924,
+        "stance_width": 0.020059823989868164,
+        "hip_ankle_ratio": 2.0735080879993344,
+        "weight_transfer": 0.020059823989868164
+      },
+      "scores": {
+        "footwork": 4,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Poor foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 58,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 56.84932961123326,
+        "back_elbow_angle": 179.83417438276484,
+        "spine_lean": 24.443584004628722,
+        "front_knee_angle": 121.18577137104808,
+        "head_knee_alignment": 0.055600881576538086,
+        "stance_width": 0.02019423246383667,
+        "hip_ankle_ratio": 2.230449553280225,
+        "weight_transfer": 0.02019423246383667
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 7
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Good forward lean through shot"
+        ]
+      }
+    },
+    {
+      "frame_number": 59,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 65.2450475725184,
+        "back_elbow_angle": 145.44570357845137,
+        "spine_lean": 26.87501796822436,
+        "front_knee_angle": 124.82284088270367,
+        "head_knee_alignment": 0.06237483024597168,
+        "stance_width": 0.022343158721923828,
+        "hip_ankle_ratio": 2.3009715730840643,
+        "weight_transfer": 0.022343158721923828
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 60,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 72.57773615654429,
+        "back_elbow_angle": 138.7065656450419,
+        "spine_lean": 27.880037820644397,
+        "front_knee_angle": 136.81912175904014,
+        "head_knee_alignment": 0.06811553239822388,
+        "stance_width": 0.02999025583267212,
+        "hip_ankle_ratio": 1.706641916077217,
+        "weight_transfer": 0.02999025583267212
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 61,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 86.19311084905297,
+        "back_elbow_angle": 115.89364874252023,
+        "spine_lean": 26.893150849101136,
+        "front_knee_angle": 148.70749538879042,
+        "head_knee_alignment": 0.07031857967376709,
+        "stance_width": 0.029180586338043213,
+        "hip_ankle_ratio": 1.7176945435679138,
+        "weight_transfer": 0.029180586338043213
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 62,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 83.12152240375627,
+        "back_elbow_angle": 7.365863485558246,
+        "spine_lean": 27.346465082384373,
+        "front_knee_angle": 159.03541345764404,
+        "head_knee_alignment": 0.07439374923706055,
+        "stance_width": 0.004585683345794678,
+        "hip_ankle_ratio": 1.0,
+        "weight_transfer": 0.004585683345794678
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 63,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 83.53188734726113,
+        "back_elbow_angle": 12.059066437622274,
+        "spine_lean": 25.57540017269,
+        "front_knee_angle": 167.15709141119228,
+        "head_knee_alignment": 0.07798659801483154,
+        "stance_width": 0.003962874412536621,
+        "hip_ankle_ratio": 1.0,
+        "weight_transfer": -0.003962874412536621
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 64,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 56.9622472338763,
+        "back_elbow_angle": 2.392735289734262,
+        "spine_lean": 28.280412882940922,
+        "front_knee_angle": 172.20950241404609,
+        "head_knee_alignment": 0.07815128564834595,
+        "stance_width": 0.02018195390701294,
+        "hip_ankle_ratio": 2.7408453116832106,
+        "weight_transfer": -0.02018195390701294
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 65,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 79.31583059789224,
+        "back_elbow_angle": 10.847669704327439,
+        "spine_lean": 29.137364435774888,
+        "front_knee_angle": 154.12740657299085,
+        "head_knee_alignment": 0.07334691286087036,
+        "stance_width": 0.028612792491912842,
+        "hip_ankle_ratio": 1.8351835148101316,
+        "weight_transfer": -0.028612792491912842
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 66,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 62.322868057150124,
+        "back_elbow_angle": 74.31360139863415,
+        "spine_lean": 29.17622200683138,
+        "front_knee_angle": 178.43262211768428,
+        "head_knee_alignment": 0.0755351185798645,
+        "stance_width": 0.041189610958099365,
+        "hip_ankle_ratio": 1.2595829227245035,
+        "weight_transfer": -0.041189610958099365
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 67,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 43.70988825472777,
+        "back_elbow_angle": 33.15846373220018,
+        "spine_lean": 31.53413435606876,
+        "front_knee_angle": 172.86426591324965,
+        "head_knee_alignment": 0.0800325870513916,
+        "stance_width": 0.04457426071166992,
+        "hip_ankle_ratio": 1.2552311214283423,
+        "weight_transfer": -0.04457426071166992
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 68,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 42.08912887245707,
+        "back_elbow_angle": 2.27444337225657,
+        "spine_lean": 33.15528726529765,
+        "front_knee_angle": 162.96731132538207,
+        "head_knee_alignment": 0.08292394876480103,
+        "stance_width": 0.04421132802963257,
+        "hip_ankle_ratio": 1.0600410115093772,
+        "weight_transfer": -0.04421132802963257
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 69,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 37.463920418940994,
+        "back_elbow_angle": 17.162968143049916,
+        "spine_lean": 35.31136332939037,
+        "front_knee_angle": 165.6479242832661,
+        "head_knee_alignment": 0.08875042200088501,
+        "stance_width": 0.04453760385513306,
+        "hip_ankle_ratio": 1.1819953239821899,
+        "weight_transfer": -0.04453760385513306
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 70,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 56.31928545838718,
+        "back_elbow_angle": 12.780550045242789,
+        "spine_lean": 39.28477488223647,
+        "front_knee_angle": 177.0440714629306,
+        "head_knee_alignment": 0.09302949905395508,
+        "stance_width": 0.04512465000152588,
+        "hip_ankle_ratio": 1.1446980844470627,
+        "weight_transfer": -0.04512465000152588
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 71,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 87.40077100932335,
+        "back_elbow_angle": 131.8075012147175,
+        "spine_lean": 39.70389680713267,
+        "front_knee_angle": 170.3304648966857,
+        "head_knee_alignment": 0.08807462453842163,
+        "stance_width": 0.05166584253311157,
+        "hip_ankle_ratio": 0.8101242603618559,
+        "weight_transfer": -0.05166584253311157
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 6,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 72,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 138.55114711838763,
+        "back_elbow_angle": 156.92320585007536,
+        "spine_lean": 36.33618484065047,
+        "front_knee_angle": 155.94871352077192,
+        "head_knee_alignment": 0.08779770135879517,
+        "stance_width": 0.043875157833099365,
+        "hip_ankle_ratio": 0.3470859377016532,
+        "weight_transfer": -0.043875157833099365
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 73,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 158.45147568559548,
+        "back_elbow_angle": 125.57648080242306,
+        "spine_lean": 40.48441999650877,
+        "front_knee_angle": 146.45460371043225,
+        "head_knee_alignment": 0.08440083265304565,
+        "stance_width": 0.03549826145172119,
+        "hip_ankle_ratio": 0.9928857113113329,
+        "weight_transfer": -0.03549826145172119
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 8,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 74,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 176.13396591637522,
+        "back_elbow_angle": 92.54664907137676,
+        "spine_lean": 42.439403132757484,
+        "front_knee_angle": 141.08884977324928,
+        "head_knee_alignment": 0.07593357563018799,
+        "stance_width": 0.03599601984024048,
+        "hip_ankle_ratio": 1.368928968245426,
+        "weight_transfer": -0.03599601984024048
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 75,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 170.97297256109675,
+        "back_elbow_angle": 118.08145945122237,
+        "spine_lean": 44.59740914954258,
+        "front_knee_angle": 162.0295051888644,
+        "head_knee_alignment": 0.12334799766540527,
+        "stance_width": 0.03502178192138672,
+        "hip_ankle_ratio": 1.4436797102633228,
+        "weight_transfer": 0.03502178192138672
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 76,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 170.08643774739997,
+        "back_elbow_angle": 76.13868149066785,
+        "spine_lean": 44.81693599283017,
+        "front_knee_angle": 156.13044707502377,
+        "head_knee_alignment": 0.10377979278564453,
+        "stance_width": 0.012639939785003662,
+        "hip_ankle_ratio": 4.58810353527018,
+        "weight_transfer": -0.012639939785003662
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 77,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 172.84104234267204,
+        "back_elbow_angle": 110.93771058253573,
+        "spine_lean": 46.269526158744775,
+        "front_knee_angle": 154.08398832453872,
+        "head_knee_alignment": 0.09558296203613281,
+        "stance_width": 0.028810858726501465,
+        "hip_ankle_ratio": 1.4318756387499327,
+        "weight_transfer": -0.028810858726501465
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 78,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 147.72373614754227,
+        "back_elbow_angle": 110.47476384526892,
+        "spine_lean": 43.4432801861726,
+        "front_knee_angle": 137.27428409036025,
+        "head_knee_alignment": 0.10541588068008423,
+        "stance_width": 0.03019636869430542,
+        "hip_ankle_ratio": 1.7128842445189703,
+        "weight_transfer": 0.03019636869430542
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 79,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 178.63964751134264,
+        "back_elbow_angle": 77.98492520610989,
+        "spine_lean": 39.29172483557413,
+        "front_knee_angle": 140.4280601120016,
+        "head_knee_alignment": 0.10329920053482056,
+        "stance_width": 0.03036963939666748,
+        "hip_ankle_ratio": 1.7713701969312174,
+        "weight_transfer": 0.03036963939666748
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 80,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 156.0633619000348,
+        "back_elbow_angle": 70.3042108998002,
+        "spine_lean": 37.5333941710516,
+        "front_knee_angle": 155.06496050112324,
+        "head_knee_alignment": 0.10617411136627197,
+        "stance_width": 0.0261993408203125,
+        "hip_ankle_ratio": 2.1188619321490973,
+        "weight_transfer": 0.0261993408203125
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 81,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 158.28593225149154,
+        "back_elbow_angle": 67.3147756521087,
+        "spine_lean": 36.4270233550145,
+        "front_knee_angle": 168.12015745266382,
+        "head_knee_alignment": 0.11483651399612427,
+        "stance_width": 0.02075260877609253,
+        "hip_ankle_ratio": 2.556648888046391,
+        "weight_transfer": 0.02075260877609253
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 82,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 124.99775035334011,
+        "back_elbow_angle": 69.48578089229125,
+        "spine_lean": 36.95024829536132,
+        "front_knee_angle": 171.1759675015324,
+        "head_knee_alignment": 0.10661762952804565,
+        "stance_width": 0.00833594799041748,
+        "hip_ankle_ratio": 1.0,
+        "weight_transfer": 0.00833594799041748
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 83,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 138.67142740799864,
+        "back_elbow_angle": 64.9360656273256,
+        "spine_lean": 37.142524314281374,
+        "front_knee_angle": 168.00559842610832,
+        "head_knee_alignment": 0.10249888896942139,
+        "stance_width": 0.019953906536102295,
+        "hip_ankle_ratio": 2.8410286434607537,
+        "weight_transfer": -0.019953906536102295
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 84,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 141.82858959330088,
+        "back_elbow_angle": 60.12382964013287,
+        "spine_lean": 37.76731177305843,
+        "front_knee_angle": 145.5884657180464,
+        "head_knee_alignment": 0.10137498378753662,
+        "stance_width": 0.0252382755279541,
+        "hip_ankle_ratio": 2.188353155672275,
+        "weight_transfer": -0.0252382755279541
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 85,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 170.17611125044942,
+        "back_elbow_angle": 52.95503325354086,
+        "spine_lean": 38.21334778606129,
+        "front_knee_angle": 150.4295990207755,
+        "head_knee_alignment": 0.10973304510116577,
+        "stance_width": 0.011960983276367188,
+        "hip_ankle_ratio": 4.687534882793813,
+        "weight_transfer": 0.011960983276367188
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 86,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 131.69440817293452,
+        "back_elbow_angle": 45.84168139347595,
+        "spine_lean": 38.391985345163214,
+        "front_knee_angle": 150.2229800254372,
+        "head_knee_alignment": 0.11175239086151123,
+        "stance_width": 0.014589548110961914,
+        "hip_ankle_ratio": 3.8488593466572976,
+        "weight_transfer": 0.014589548110961914
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 87,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 123.86086653439702,
+        "back_elbow_angle": 41.13838788261534,
+        "spine_lean": 38.26053515724103,
+        "front_knee_angle": 152.2134976846757,
+        "head_knee_alignment": 0.11497491598129272,
+        "stance_width": 0.018554508686065674,
+        "hip_ankle_ratio": 3.020954534795193,
+        "weight_transfer": 0.018554508686065674
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 88,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 123.85280035485042,
+        "back_elbow_angle": 37.861723986680666,
+        "spine_lean": 37.9128678378814,
+        "front_knee_angle": 157.6250788856291,
+        "head_knee_alignment": 0.12422484159469604,
+        "stance_width": 0.02932506799697876,
+        "hip_ankle_ratio": 1.9731845778293593,
+        "weight_transfer": 0.02932506799697876
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 89,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 130.17018890326548,
+        "back_elbow_angle": 33.69744165079998,
+        "spine_lean": 38.82450788377206,
+        "front_knee_angle": 169.52996816232164,
+        "head_knee_alignment": 0.1277143955230713,
+        "stance_width": 0.040670692920684814,
+        "hip_ankle_ratio": 1.2695690278028142,
+        "weight_transfer": 0.040670692920684814
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 90,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 123.02475517893323,
+        "back_elbow_angle": 33.07919354820739,
+        "spine_lean": 38.81992507377795,
+        "front_knee_angle": 162.56088800493603,
+        "head_knee_alignment": 0.12550371885299683,
+        "stance_width": 0.04394567012786865,
+        "hip_ankle_ratio": 1.1822630566700032,
+        "weight_transfer": 0.04394567012786865
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 91,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 119.5816053745549,
+        "back_elbow_angle": 34.68269459871409,
+        "spine_lean": 38.93037371749372,
+        "front_knee_angle": 154.37098357776287,
+        "head_knee_alignment": 0.12192624807357788,
+        "stance_width": 0.045574307441711426,
+        "hip_ankle_ratio": 1.1534926302297903,
+        "weight_transfer": 0.045574307441711426
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 92,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 123.59479477180007,
+        "back_elbow_angle": 35.17030682342443,
+        "spine_lean": 38.208075745440645,
+        "front_knee_angle": 159.45166621370865,
+        "head_knee_alignment": 0.12457495927810669,
+        "stance_width": 0.050271570682525635,
+        "hip_ankle_ratio": 1.0796830037810479,
+        "weight_transfer": 0.050271570682525635
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 6,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Good weight transfer to front foot"
+        ]
+      }
+    },
+    {
+      "frame_number": 93,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 120.96670372478324,
+        "back_elbow_angle": 34.26820264312616,
+        "spine_lean": 37.90973725208781,
+        "front_knee_angle": 158.0683990909422,
+        "head_knee_alignment": 0.1244271993637085,
+        "stance_width": 0.049770236015319824,
+        "hip_ankle_ratio": 1.1166698203366203,
+        "weight_transfer": 0.049770236015319824
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 94,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 121.11895374317693,
+        "back_elbow_angle": 36.05962203265004,
+        "spine_lean": 37.45704646054819,
+        "front_knee_angle": 155.30297176209297,
+        "head_knee_alignment": 0.12329524755477905,
+        "stance_width": 0.047376811504364014,
+        "hip_ankle_ratio": 1.1630230068276948,
+        "weight_transfer": 0.047376811504364014
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 95,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 120.65117386698472,
+        "back_elbow_angle": 37.20359120286411,
+        "spine_lean": 36.98034636381483,
+        "front_knee_angle": 158.94508429953584,
+        "head_knee_alignment": 0.12563341856002808,
+        "stance_width": 0.046646296977996826,
+        "hip_ankle_ratio": 1.178540624460928,
+        "weight_transfer": 0.046646296977996826
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 96,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 121.26199524209099,
+        "back_elbow_angle": 37.54219852427516,
+        "spine_lean": 36.01801003019363,
+        "front_knee_angle": 164.69524073005402,
+        "head_knee_alignment": 0.12623047828674316,
+        "stance_width": 0.04569905996322632,
+        "hip_ankle_ratio": 1.220342166392984,
+        "weight_transfer": 0.04569905996322632
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 97,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 121.45998885208691,
+        "back_elbow_angle": 35.58125234544106,
+        "spine_lean": 35.89515894255955,
+        "front_knee_angle": 168.93303519961714,
+        "head_knee_alignment": 0.12769848108291626,
+        "stance_width": 0.042063772678375244,
+        "hip_ankle_ratio": 1.3565415402578669,
+        "weight_transfer": 0.042063772678375244
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 98,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 120.94474117933073,
+        "back_elbow_angle": 35.208625295677884,
+        "spine_lean": 35.965161939013434,
+        "front_knee_angle": 168.17766162355665,
+        "head_knee_alignment": 0.12729066610336304,
+        "stance_width": 0.04262739419937134,
+        "hip_ankle_ratio": 1.3405782409472446,
+        "weight_transfer": 0.04262739419937134
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 99,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 124.09048437095221,
+        "back_elbow_angle": 36.25298445628122,
+        "spine_lean": 35.885787253000906,
+        "front_knee_angle": 172.2541615744528,
+        "head_knee_alignment": 0.12552446126937866,
+        "stance_width": 0.041970133781433105,
+        "hip_ankle_ratio": 1.357554300126963,
+        "weight_transfer": 0.041970133781433105
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 100,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 126.85896601442207,
+        "back_elbow_angle": 42.25657165914976,
+        "spine_lean": 35.4604620231734,
+        "front_knee_angle": 160.56164976749037,
+        "head_knee_alignment": 0.12184476852416992,
+        "stance_width": 0.042496442794799805,
+        "hip_ankle_ratio": 1.3383583086011792,
+        "weight_transfer": 0.042496442794799805
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 101,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 131.09891084305858,
+        "back_elbow_angle": 50.2021307622428,
+        "spine_lean": 35.47209868605109,
+        "front_knee_angle": 145.52876266810486,
+        "head_knee_alignment": 0.12140655517578125,
+        "stance_width": 0.042422592639923096,
+        "hip_ankle_ratio": 1.399148276109159,
+        "weight_transfer": 0.042422592639923096
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 102,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 124.8823250086093,
+        "back_elbow_angle": 57.267842221159555,
+        "spine_lean": 36.71575945604613,
+        "front_knee_angle": 143.26682613624106,
+        "head_knee_alignment": 0.12360364198684692,
+        "stance_width": 0.04194998741149902,
+        "hip_ankle_ratio": 1.429454791390785,
+        "weight_transfer": 0.04194998741149902
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 103,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 123.56348589347886,
+        "back_elbow_angle": 65.9297839430754,
+        "spine_lean": 36.995281345394325,
+        "front_knee_angle": 139.418748911916,
+        "head_knee_alignment": 0.12100225687026978,
+        "stance_width": 0.04062372446060181,
+        "hip_ankle_ratio": 1.4711313720282941,
+        "weight_transfer": 0.04062372446060181
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 104,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 119.90749897958212,
+        "back_elbow_angle": 76.43765931497293,
+        "spine_lean": 36.2356580100771,
+        "front_knee_angle": 133.15205533579032,
+        "head_knee_alignment": 0.1098441481590271,
+        "stance_width": 0.04070723056793213,
+        "hip_ankle_ratio": 1.400044512514752,
+        "weight_transfer": 0.04070723056793213
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 105,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 122.99259381546901,
+        "back_elbow_angle": 78.016565136033,
+        "spine_lean": 35.108232435743844,
+        "front_knee_angle": 126.92237511522448,
+        "head_knee_alignment": 0.10085737705230713,
+        "stance_width": 0.04000753164291382,
+        "hip_ankle_ratio": 1.4128885677465493,
+        "weight_transfer": 0.04000753164291382
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 106,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 23.03094767761329,
+        "back_elbow_angle": 99.12838989221267,
+        "spine_lean": 35.39181631693834,
+        "front_knee_angle": 117.1740708375527,
+        "head_knee_alignment": 0.09791028499603271,
+        "stance_width": 0.040263593196868896,
+        "hip_ankle_ratio": 1.3737407681000013,
+        "weight_transfer": 0.040263593196868896
+      },
+      "scores": {
+        "footwork": 4,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Poor foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 107,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 48.29808098435375,
+        "back_elbow_angle": 79.50536261267413,
+        "spine_lean": 34.979326681258776,
+        "front_knee_angle": 116.6270011951142,
+        "head_knee_alignment": 0.0943419337272644,
+        "stance_width": 0.03978687524795532,
+        "hip_ankle_ratio": 1.342477225162656,
+        "weight_transfer": 0.03978687524795532
+      },
+      "scores": {
+        "footwork": 4,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Poor foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 108,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 63.95008244114685,
+        "back_elbow_angle": 89.44530702031986,
+        "spine_lean": 35.45614612985322,
+        "front_knee_angle": 123.87297840353183,
+        "head_knee_alignment": 0.09760546684265137,
+        "stance_width": 0.03445559740066528,
+        "hip_ankle_ratio": 1.5319261195462825,
+        "weight_transfer": 0.03445559740066528
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 109,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 82.6489901845113,
+        "back_elbow_angle": 40.65274888373502,
+        "spine_lean": 36.243735684574105,
+        "front_knee_angle": 125.8759471560566,
+        "head_knee_alignment": 0.09592068195343018,
+        "stance_width": 0.03446173667907715,
+        "hip_ankle_ratio": 1.4967535612239957,
+        "weight_transfer": 0.03446173667907715
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 110,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 95.85263417246045,
+        "back_elbow_angle": 93.83606481513291,
+        "spine_lean": 35.30010524009086,
+        "front_knee_angle": 127.43685509666453,
+        "head_knee_alignment": 0.09684711694717407,
+        "stance_width": 0.033928096294403076,
+        "hip_ankle_ratio": 1.5203638669826551,
+        "weight_transfer": 0.033928096294403076
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 4,
+        "head_position": 7,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 111,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 106.57070490018478,
+        "back_elbow_angle": 119.34532658077164,
+        "spine_lean": 34.099232849491656,
+        "front_knee_angle": 132.11908794088043,
+        "head_knee_alignment": 0.0964617133140564,
+        "stance_width": 0.03612196445465088,
+        "hip_ankle_ratio": 1.43190886199602,
+        "weight_transfer": 0.03612196445465088
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 7,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 112,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 113.81686619188692,
+        "back_elbow_angle": 128.84230023065783,
+        "spine_lean": 32.33542401234637,
+        "front_knee_angle": 134.03127114824147,
+        "head_knee_alignment": 0.09956562519073486,
+        "stance_width": 0.039575934410095215,
+        "hip_ankle_ratio": 1.3176103281152576,
+        "weight_transfer": 0.039575934410095215
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 7,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 113,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 116.17844586306802,
+        "back_elbow_angle": 117.54355922730551,
+        "spine_lean": 30.577533341652344,
+        "front_knee_angle": 137.70681332161703,
+        "head_knee_alignment": 0.10005807876586914,
+        "stance_width": 0.04007691144943237,
+        "hip_ankle_ratio": 1.300723252808312,
+        "weight_transfer": 0.04007691144943237
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 6,
+        "head_position": 7,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 114,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 115.20330503107706,
+        "back_elbow_angle": 122.97280725844398,
+        "spine_lean": 29.21285630797922,
+        "front_knee_angle": 138.19013678117517,
+        "head_knee_alignment": 0.10193240642547607,
+        "stance_width": 0.04451948404312134,
+        "hip_ankle_ratio": 1.1721418692672372,
+        "weight_transfer": 0.04451948404312134
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 7,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 115,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 116.40984870332927,
+        "back_elbow_angle": 132.05345473867743,
+        "spine_lean": 27.40727417311269,
+        "front_knee_angle": 161.4124749134169,
+        "head_knee_alignment": 0.11021173000335693,
+        "stance_width": 0.03284710645675659,
+        "hip_ankle_ratio": 1.5534647230997871,
+        "weight_transfer": 0.03284710645675659
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 7,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Acceptable body position"
+        ]
+      }
+    },
+    {
+      "frame_number": 116,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 117.6367551576367,
+        "back_elbow_angle": 137.31397471000884,
+        "spine_lean": 24.534463830820442,
+        "front_knee_angle": 152.48578525049737,
+        "head_knee_alignment": 0.10203230381011963,
+        "stance_width": 0.04149359464645386,
+        "hip_ankle_ratio": 1.2241150216836387,
+        "weight_transfer": 0.04149359464645386
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 7,
+        "follow_through": 7
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Good forward lean through shot"
+        ]
+      }
+    },
+    {
+      "frame_number": 117,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 114.4529520838093,
+        "back_elbow_angle": 137.55131359966154,
+        "spine_lean": 21.32521762042279,
+        "front_knee_angle": 157.3215590234679,
+        "head_knee_alignment": 0.09562331438064575,
+        "stance_width": 0.031374335289001465,
+        "hip_ankle_ratio": 1.5723515979132707,
+        "weight_transfer": 0.031374335289001465
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 7,
+        "follow_through": 7
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Good head position"
+        ],
+        "follow_through": [
+          "Good forward lean through shot"
+        ]
+      }
+    },
+    {
+      "frame_number": 118,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 116.44860832492385,
+        "back_elbow_angle": 145.41350423043014,
+        "spine_lean": 17.666277124218855,
+        "front_knee_angle": 177.4531499436768,
+        "head_knee_alignment": 0.0781019926071167,
+        "stance_width": 0.03699779510498047,
+        "hip_ankle_ratio": 1.0892914679726768,
+        "weight_transfer": -0.03699779510498047
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Good forward lean through shot",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 119,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 119.33128642583523,
+        "back_elbow_angle": 138.53806211736318,
+        "spine_lean": 17.36426017488866,
+        "front_knee_angle": 140.21518351722236,
+        "head_knee_alignment": 0.04397398233413696,
+        "stance_width": 0.050259411334991455,
+        "hip_ankle_ratio": 0.6868288320981768,
+        "weight_transfer": -0.050259411334991455
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 6,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Good forward lean through shot",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 120,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 129.92364480705217,
+        "back_elbow_angle": 144.81911196712068,
+        "spine_lean": 13.116925847968071,
+        "front_knee_angle": 130.73113724395904,
+        "head_knee_alignment": 0.030351221561431885,
+        "stance_width": 0.047548532485961914,
+        "hip_ankle_ratio": 0.4229051862028852,
+        "weight_transfer": -0.047548532485961914
+      },
+      "scores": {
+        "footwork": 6,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 6
+      },
+      "comments": {
+        "footwork": [
+          "Front knee too bent, affecting reach"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Good forward lean through shot",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 121,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 132.71186274820084,
+        "back_elbow_angle": 150.925935489938,
+        "spine_lean": 9.410313031686565,
+        "front_knee_angle": 142.89037168740492,
+        "head_knee_alignment": 0.02649688720703125,
+        "stance_width": 0.05145764350891113,
+        "hip_ankle_ratio": 0.2492818388631741,
+        "weight_transfer": -0.05145764350891113
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 122,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 137.22738553281752,
+        "back_elbow_angle": 157.3004480716363,
+        "spine_lean": 7.861535904245088,
+        "front_knee_angle": 141.19868088895643,
+        "head_knee_alignment": 0.020704448223114014,
+        "stance_width": 0.04847639799118042,
+        "hip_ankle_ratio": 0.20318480657175284,
+        "weight_transfer": -0.04847639799118042
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 123,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 140.8567780148551,
+        "back_elbow_angle": 159.2766797458757,
+        "spine_lean": 6.553215749785734,
+        "front_knee_angle": 144.75134135700202,
+        "head_knee_alignment": 0.016743898391723633,
+        "stance_width": 0.04892992973327637,
+        "hip_ankle_ratio": 0.05648501415505757,
+        "weight_transfer": -0.04892992973327637
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 124,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "right",
+        "front_elbow_angle": 147.8924707284359,
+        "back_elbow_angle": 158.07273710698774,
+        "spine_lean": 5.5205652869248745,
+        "front_knee_angle": 145.71239461662142,
+        "head_knee_alignment": 0.023507773876190186,
+        "stance_width": 0.01805698871612549,
+        "hip_ankle_ratio": 0.3784139747677804,
+        "weight_transfer": -0.01805698871612549
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 125,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 153.72205169546942,
+        "back_elbow_angle": 155.44789039526532,
+        "spine_lean": 5.882710823846872,
+        "front_knee_angle": 159.4566790060993,
+        "head_knee_alignment": 0.03700530529022217,
+        "stance_width": 0.04236018657684326,
+        "hip_ankle_ratio": 0.09878483605980701,
+        "weight_transfer": -0.04236018657684326
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 126,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 170.8009317006235,
+        "back_elbow_angle": 164.42322287619788,
+        "spine_lean": 2.5126783683434106,
+        "front_knee_angle": 172.1616520278024,
+        "head_knee_alignment": 0.02674102783203125,
+        "stance_width": 0.024729490280151367,
+        "hip_ankle_ratio": 0.14349517464786016,
+        "weight_transfer": 0.024729490280151367
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better"
+        ]
+      }
+    },
+    {
+      "frame_number": 127,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 176.35506494550273,
+        "back_elbow_angle": 168.6709437137848,
+        "spine_lean": 1.7571576757891547,
+        "front_knee_angle": 157.69267735710923,
+        "head_knee_alignment": 0.05164527893066406,
+        "stance_width": 0.02726346254348755,
+        "hip_ankle_ratio": 0.43466074922661535,
+        "weight_transfer": -0.02726346254348755
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 128,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 147.12949007355732,
+        "back_elbow_angle": 169.39787213874044,
+        "spine_lean": 3.190385734245707,
+        "front_knee_angle": 163.5518297864355,
+        "head_knee_alignment": 0.041135549545288086,
+        "stance_width": 0.044880568981170654,
+        "hip_ankle_ratio": 0.5093383410516474,
+        "weight_transfer": -0.044880568981170654
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 4,
+        "bat_swing": 7,
+        "head_position": 9,
+        "follow_through": 4
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Balance needs improvement"
+        ],
+        "bat_swing": [
+          "Excellent bat swing mechanics"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Body position could be better",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 129,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 119.41368984086488,
+        "back_elbow_angle": 175.7091658544317,
+        "spine_lean": 7.331347269695708,
+        "front_knee_angle": 177.86948782870087,
+        "head_knee_alignment": 0.03314018249511719,
+        "stance_width": 0.05419033765792847,
+        "hip_ankle_ratio": 0.7634472586323905,
+        "weight_transfer": -0.05419033765792847
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 6,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 130,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 100.51107352303465,
+        "back_elbow_angle": 175.50536849585296,
+        "spine_lean": 6.118601926156862,
+        "front_knee_angle": 178.28266057912484,
+        "head_knee_alignment": 0.03332531452178955,
+        "stance_width": 0.061152517795562744,
+        "hip_ankle_ratio": 0.8202323851890262,
+        "weight_transfer": -0.061152517795562744
+      },
+      "scores": {
+        "footwork": 7,
+        "balance": 6,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Good front foot positioning"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 131,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 95.64054787855105,
+        "back_elbow_angle": 174.99136979039048,
+        "spine_lean": 5.614238805312372,
+        "front_knee_angle": 165.88503237348172,
+        "head_knee_alignment": 0.029278993606567383,
+        "stance_width": 0.06685245037078857,
+        "hip_ankle_ratio": 0.7899666368877263,
+        "weight_transfer": -0.06685245037078857
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 6,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 132,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 100.98811087889689,
+        "back_elbow_angle": 173.99777776752137,
+        "spine_lean": 5.508860154405046,
+        "front_knee_angle": 159.62060560264288,
+        "head_knee_alignment": 0.02607935667037964,
+        "stance_width": 0.07130157947540283,
+        "hip_ankle_ratio": 0.7402791408427392,
+        "weight_transfer": -0.07130157947540283
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 6,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 133,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 92.84883628411433,
+        "back_elbow_angle": 176.9785141950571,
+        "spine_lean": 6.576787169052407,
+        "front_knee_angle": 158.18545728545925,
+        "head_knee_alignment": 0.022520899772644043,
+        "stance_width": 0.06731849908828735,
+        "hip_ankle_ratio": 0.8152622105032951,
+        "weight_transfer": -0.06731849908828735
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 6,
+        "bat_swing": 4,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Bat swing needs refinement"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 134,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 86.94441890807099,
+        "back_elbow_angle": 166.91570952123413,
+        "spine_lean": 6.586837680902581,
+        "front_knee_angle": 159.9680782664354,
+        "head_knee_alignment": 0.027858197689056396,
+        "stance_width": 0.07160556316375732,
+        "hip_ankle_ratio": 0.7657086824567858,
+        "weight_transfer": -0.07160556316375732
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 6,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    },
+    {
+      "frame_number": 135,
+      "pose_detected": true,
+      "metrics": {
+        "batting_side": "left",
+        "front_elbow_angle": 85.89383621586039,
+        "back_elbow_angle": 165.94644531296498,
+        "spine_lean": 7.526561789149479,
+        "front_knee_angle": 164.76743745900419,
+        "head_knee_alignment": 0.03422659635543823,
+        "stance_width": 0.08158588409423828,
+        "hip_ankle_ratio": 0.6531037767828963,
+        "weight_transfer": -0.08158588409423828
+      },
+      "scores": {
+        "footwork": 9,
+        "balance": 6,
+        "bat_swing": 5,
+        "head_position": 9,
+        "follow_through": 5
+      },
+      "comments": {
+        "footwork": [
+          "Excellent front foot positioning and knee angle"
+        ],
+        "balance": [
+          "Good balance"
+        ],
+        "bat_swing": [
+          "Good bat swing"
+        ],
+        "head_position": [
+          "Excellent head position and balance"
+        ],
+        "follow_through": [
+          "Acceptable body position",
+          "Limited weight transfer"
+        ]
+      }
+    }
+  ]
+}
